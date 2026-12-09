@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f4">
+  <title>Айдана, ты — моё любимое чудо</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+    :root{--ink:#382b32;--muted:#806c74;--rose:#b94f65;--cream:#fff8f4;--blush:#f8e8e5;--line:#ead8d4}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Manrope,system-ui,sans-serif}
+    .top{position:absolute;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:26px 7vw;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+    .brand{font-family:"Cormorant Garamond",serif;font-size:25px;letter-spacing:.04em;text-transform:none}
+    .hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:125px 24px 80px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#fff 0%,#fff9f5 45%,#f5e4e3 100%)}
+    .hero:before,.hero:after{content:"✳";position:absolute;color:#d7a0a3;opacity:.55;font-size:clamp(55px,10vw,130px);font-family:serif}
+    .hero:before{left:8%;top:25%;transform:rotate(-18deg)}.hero:after{right:9%;bottom:20%;font-size:90px}
+    .hero-inner{max-width:830px;position:relative;z-index:1}
+    .eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);font-weight:700}
+    h1,h2,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+    h1{font-size:clamp(56px,10vw,116px);line-height:.92;margin:22px 0}
+    h1 em{color:var(--rose);font-weight:400}
+    .lead{font-size:16px;color:var(--muted);line-height:1.8;max-width:540px;margin:24px auto 30px}
+    .button{border:0;background:var(--rose);color:#fff;padding:15px 25px;border-radius:999px;font:600 13px Manrope,sans-serif;cursor:pointer;transition:.2s;box-shadow:0 10px 25px #b94f6530}
+    .button:hover{transform:translateY(-2px);box-shadow:0 13px 30px #b94f6544}
+    .scroll{position:absolute;bottom:25px;left:0;right:0;color:#9d858c;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+    section{padding:100px 24px}.wrap{max-width:960px;margin:auto}
+    .intro{text-align:center;background:#fff}
+    .intro h2,.plans h2{font-size:clamp(42px,6vw,68px);margin:14px 0}
+    .intro p{max-width:650px;margin:0 auto;color:var(--muted);line-height:1.95}
+    .note{background:var(--blush);padding:90px 24px}
+    .note-card{max-width:760px;margin:auto;background:#fffdfb;padding:clamp(30px,7vw,72px);box-shadow:0 20px 70px #70444a10;position:relative}
+    .note-card:before{content:"♡";position:absolute;right:28px;top:12px;color:#d39198;font-size:32px}
+    .note-card h2{font-size:49px;margin:0 0 22px}
+    .letter{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;line-height:1.65;color:#58474e}
+    .letter p{margin:0 0 14px}
+    .signature{margin-top:25px;color:var(--rose);font-size:26px}
+    .plans{text-align:center}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:45px;text-align:left}
+    .card{padding:28px 25px;border:1px solid var(--line);background:#fff;border-radius:4px;min-height:190px}
+    .card .icon{font-size:25px}.card h3{font:600 15px Manrope;margin:15px 0 9px}
+    .card p{font-size:13px;color:var(--muted);line-height:1.75;margin:0}
+    .question{background:#493941;color:#fff;text-align:center;padding:82px 24px}
+    .question h2{font-size:clamp(43px,7vw,74px);margin:12px 0}
+    .question p{color:#e9dadd;font-size:14px}
+    .question .button{background:#fff;color:#573844;margin-top:14px}
+    footer{text-align:center;padding:26px;color:#9d858c;font-size:11px;letter-spacing:.08em}
+    #toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#493941;color:white;padding:14px 20px;border-radius:999px;font-size:13px;transition:.3s;z-index:5;white-space:nowrap}
+    #toast.show{opacity:1;transform:translate(-50%,0)}
+    .heart{position:fixed;z-index:4;pointer-events:none;animation:float 1.8s ease-out forwards;font-size:23px}
+    @keyframes float{to{transform:translate(var(--x),-110vh) rotate(30deg);opacity:0}}
+    @media(max-width:650px){.top{padding:20px 6vw}.top .right{display:none}.hero{min-height:85vh}.hero:before{left:3%;top:19%}.hero:after{right:3%;bottom:14%}.cards{grid-template-columns:1fr}.card{min-height:0}.note-card h2{font-size:42px}section{padding:75px 20px}}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="brand">для Айданы ♡</div><div class="right">маленькое напоминание о большом чувстве</div></header>
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">одна страница — только для тебя</div>
+        <h1>Айдана,<br><em>ты — моё</em><br>любимое чудо</h1>
+        <p class="lead">Просто захотелось оставить здесь немного тепла и напомнить: рядом с тобой даже обычный день становится особенным.</p>
+        <button class="button" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Прочитать письмо ↓</button>
+      </div>
+      <div class="scroll">листай чуть ниже · там слова для тебя</div>
+    </section>
+    <section class="intro">
+      <div class="wrap">
+        <div class="eyebrow">если вдруг ты забыла</div>
+        <h2 class="serif">Ты — мой любимый человек</h2>
+        <p>Мне нравится твоя улыбка, твой взгляд на мир и то спокойное счастье, которое появляется, когда мы просто рядом. Спасибо, что ты есть, Айдана.</p>
+      </div>
+    </section>
+    <section class="note" id="letter">
+      <article class="note-card">
+        <div class="eyebrow">несколько слов от сердца</div>
+        <h2>Моя дорогая Айдана,</h2>
+        <div class="letter">
+          <p>Я не всегда нахожу идеальные слова, поэтому оставлю их здесь.</p>
+          <p>Ты делаешь мою жизнь светлее — одним сообщением, одной улыбкой, одним своим «привет». С тобой хочется замечать красивые мелочи, мечтать о будущем и ценить каждый момент.</p>
+          <p>Пусть сегодня у тебя будет повод улыбнуться. А если повода нет — вот он: ты очень важна для меня.</p>
+        </div>
+        <div class="signature">Обнимаю крепко ♡</div>
+      </article>
+    </section>
+    <section class="plans">
+      <div class="wrap">
+        <div class="eyebrow">наши маленькие приключения</div>
+        <h2>Что бы нам сделать вместе?</h2>
+        <div class="cards">
+          <article class="card"><div class="icon">☕</div><h3>Тёплый вечер</h3><p>Взять любимые напитки, найти уютное место и болтать обо всём на свете.</p></article>
+          <article class="card"><div class="icon">🌙</div><h3>Прогулка без спешки</h3><p>Выбрать красивый маршрут, слушать музыку и ловить хорошие моменты.</p></article>
+          <article class="card"><div class="icon">🍓</div><h3>Свидание-сюрприз</h3><p>Пусть каждый придумает по одной милой детали — и сложим их в наш план.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="question">
+      <div class="eyebrow" style="color:#f1b8c0">и последний вопрос</div>
+      <h2>Улыбнулась? ♡</h2>
+      <p>Если да — нажми на кнопку. Это отправит немного сердечек прямо на экран.</p>
+      <button class="button" id="hearts">Да, улыбнулась ✨</button>
+    </section>
+  </main>
+  <footer>Сделано с теплом специально для Айданы · ♡</footer>
+  <div id="toast">Это тебе, Айдана ♡</div>
+  <script>
+    const btn=document.querySelector('#hearts'),toast=document.querySelector('#toast');
+    btn.addEventListener('click',()=>{
+      for(let i=0;i<18;i++){
+        const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✿'][Math.floor(Math.random()*3)];
+        h.style.left=(10+Math.random()*80)+'vw';h.style.top=(55+Math.random()*35)+'vh';h.style.color=['#bb5870','#dc8790','#e2a7a0'][i%3];
+        h.style.setProperty('--x',(Math.random()*150-75)+'px');h.style.animationDelay=(Math.random()*.45)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),2400);
+      }
+      toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2200);
+    });
+  </script>
+</body>
+</html>
